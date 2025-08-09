@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="profile">
+            <h2 id="profileName">Gestano Rozak Bachtiar</h2>
+            <p id="profileRole">Software Engineer</p>
+        </div>
+        <div class="time">
+            <p id="currentTime"></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="todo-input">
+            <textarea id="taskInput" placeholder="Tulis tugas..."></textarea>
+            <select id="priorityLevel">
+                <option value="Rendah">Rendah</option>
+                <option value="Medium">Medium</option>
+                <option value="Tinggi">Tinggi</option>
+            </select>
+            <button id="addTaskBtn">Tambah Tugas</button>
+        </section>
+
+        <section class="todo-list">
+            <h3>Daftar Tugas</h3>
+            <ul id="todoItems"></ul>
+            <button id="deleteAllBtn" class="delete-all">Hapus Semua</button>
+        </section>
+
+        <section class="done-list">
+            <h3>Selesai</h3>
+            <ul id="doneItems"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
